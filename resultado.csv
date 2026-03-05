@@ -1,0 +1,4 @@
+timestamp,url,name,raw_price,price,notes
+2026-03-05T00:33:35.358225,https://www.amazon.com/dp/B08N5WRWNW,Amazon.com,,,Preço não detectado com seletores heurísticos
+2026-03-05T00:33:35.358225,https://httpbin.org/html,Herman Melville - Moby-Dick,,,Preço não detectado com seletores heurísticos
+2026-03-05T00:33:35.358225,SUMMARY,,,,average_price
